@@ -6,10 +6,13 @@
 <title>PhoneMaker فون ميكر | موبايلات وإكسسوارات وصيانة</title>
 <meta name="description" content="فون ميكر: أحدث الموبايلات والتابلت والسماعات والإكسسوارات بضمان رسمي، تقسيط لحد 24 شهر، دفع عند الاستلام، وصيانة محترفة.">
 <link rel="icon" href="assets/img/icon.png?v=2">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap"></noscript>
-<link rel="stylesheet" href="assets/css/style.css?v=2">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/cairo-arabic.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/cairo-latin.woff2" crossorigin>
+<style>
+@font-face{font-family:"Cairo";font-weight:200 1000;font-display:optional;src:url(assets/fonts/cairo-arabic.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Cairo";font-weight:200 1000;font-display:optional;src:url(assets/fonts/cairo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+2012-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<link rel="stylesheet" href="assets/css/style.css?v=20261223b">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -68,7 +71,7 @@
         <ul class="h-pts"><li><svg class="ic"><use href="#i-check"/></svg>تقسيط من غير مقدم</li><li><svg class="ic"><use href="#i-check"/></svg>دفع عند الاستلام</li><li><svg class="ic"><use href="#i-check"/></svg>ضمان الوكيل</li></ul>
       </div>
       <div class="h-art">
-        <button class="h-main" data-pid="ip17pm"><img src="https://m.media-amazon.com/images/I/61yXZ6sG6GL._AC_SL1000_.jpg" alt="iPhone 17 Pro Max"></button>
+        <button class="h-main" data-pid="ip17pm"><img fetchpriority="high" src="https://m.media-amazon.com/images/I/61yXZ6sG6GL._AC_SL1000_.jpg" alt="iPhone 17 Pro Max"></button>
         <button class="h-chip c1" data-pid="ip17pm"><b>iPhone 17 Pro Max</b><span>89,900 ج.م</span></button>
         <button class="h-chip c2" data-pid="app3"><img src="https://m.media-amazon.com/images/I/61o7EzoRpBL._AC_SL300_.jpg" alt=""><span><b>AirPods Pro 3</b>13,629 ج.م</span></button>
       </div>
