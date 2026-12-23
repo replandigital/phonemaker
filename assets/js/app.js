@@ -14,7 +14,7 @@ const GOVS = ['القاهرة', 'الجيزة', 'الإسكندرية', 'الق�
 const FREE = 1000, SHIP = 60;
 let cart = store.get('cart', {}), wish = store.get('wish', []), orders = store.get('orders', []);
 let tt; const toast = t => { const el = $('#toast'); el.innerHTML = t; el.classList.add('is-on'); clearTimeout(tt); tt = setTimeout(() => el.classList.remove('is-on'), 2400); };
-const stars = r => `<span class="stars" aria-label="تقييم ${r}">${[1, 2, 3, 4, 5].map(i => `<svg class="ic ${i <= Math.round(r) ? 'on' : ''}"><use href="#i-star"/></svg>`).join('')}</span>`;
+const stars = r => `<span class="stars" role="img" aria-label="تقييم ${r}">${[1, 2, 3, 4, 5].map(i => `<svg class="ic ${i <= Math.round(r) ? 'on' : ''}"><use href="#i-star"/></svg>`).join('')}</span>`;
 const eta = () => { const d = new Date(); d.setDate(d.getDate() + 2); return d.toLocaleDateString('ar-EG', {weekday: 'long', day: 'numeric', month: 'long'}); };
 
 /* ---------- cards ---------- */

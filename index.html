@@ -7,7 +7,8 @@
 <meta name="description" content="فون ميكر: أحدث الموبايلات والتابلت والسماعات والإكسسوارات بضمان رسمي، تقسيط لحد 24 شهر، دفع عند الاستلام، وصيانة محترفة.">
 <link rel="icon" href="assets/img/icon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap"></noscript>
 <link rel="stylesheet" href="assets/css/style.css?v=2">
 </head>
 <body>
@@ -137,9 +138,9 @@
   <div class="news"><div class="wrap news-in"><div><b>خليك أول واحد يعرف</b><small>اشترك وخد كل العروض الجديدة قبل أي حد</small></div><form id="newsF" novalidate><input id="nE" type="email" placeholder="بريدك الإلكتروني" aria-label="البريد الإلكتروني" dir="ltr"><button class="btn btn-g">اشترك</button></form><p class="msg" id="nOut" role="status"></p></div></div>
   <div class="wrap ft-in">
     <div class="ft-brand"><img src="assets/img/logo.png?v=2" alt="PhoneMaker" width="170"><p>فون ميكر: موبايلات وإكسسوارات وصيانة. بنخدمكم من 2016.</p><div class="soc"><a href="#" aria-label="فيسبوك"><svg class="ic"><use href="#i-fb"/></svg></a><a href="#" aria-label="إنستجرام"><svg class="ic"><use href="#i-ig"/></svg></a><a href="#" aria-label="تيك توك"><svg class="ic"><use href="#i-tt"/></svg></a><a href="#" class="waL" aria-label="واتساب"><svg class="ic"><use href="#i-wa"/></svg></a></div></div>
-    <div><h4>الأقسام</h4><button data-cat="phones">موبايلات</button><button data-cat="tablets">تابلت</button><button data-cat="audio">سماعات</button><button data-cat="wear">ساعات ذكية</button><button data-cat="charge">شواحن وباور بانك</button><button data-cat="cases">جرابات واسكرينات</button></div>
-    <div><h4>حسابي</h4><button data-open="orders">طلباتي</button><button data-open="wish">المفضلة</button><button data-open="cart">السلة</button><a href="#service">حجز صيانة</a></div>
-    <div class="ft-c"><h4>تواصل معانا</h4><p><svg class="ic"><use href="#i-phone"/></svg><span dir="ltr">19XXX</span> · <span dir="ltr">0100 000 0000</span></p><p><svg class="ic"><use href="#i-pin"/></svg>مدينة نصر، شارع عباس العقاد</p><p><svg class="ic"><use href="#i-clock"/></svg>يوميًا من 11 الصبح لـ 12 بالليل</p><p><svg class="ic"><use href="#i-mail"/></svg>care@phonemaker.eg</p></div>
+    <div><h4 role="heading" aria-level="2">الأقسام</h4><button data-cat="phones">موبايلات</button><button data-cat="tablets">تابلت</button><button data-cat="audio">سماعات</button><button data-cat="wear">ساعات ذكية</button><button data-cat="charge">شواحن وباور بانك</button><button data-cat="cases">جرابات واسكرينات</button></div>
+    <div><h4 role="heading" aria-level="2">حسابي</h4><button data-open="orders">طلباتي</button><button data-open="wish">المفضلة</button><button data-open="cart">السلة</button><a href="#service">حجز صيانة</a></div>
+    <div class="ft-c"><h4 role="heading" aria-level="2">تواصل معانا</h4><p><svg class="ic"><use href="#i-phone"/></svg><span dir="ltr">19XXX</span> · <span dir="ltr">0100 000 0000</span></p><p><svg class="ic"><use href="#i-pin"/></svg>مدينة نصر، شارع عباس العقاد</p><p><svg class="ic"><use href="#i-clock"/></svg>يوميًا من 11 الصبح لـ 12 بالليل</p><p><svg class="ic"><use href="#i-mail"/></svg>care@phonemaker.eg</p></div>
   </div>
   <div class="wrap ft-bot"><span>© <span id="yr"></span> PhoneMaker. كل الحقوق محفوظة. نسخة تجريبية.</span><span>صُنع في مصر 🇪🇬</span></div>
 </footer>
@@ -151,6 +152,7 @@
 <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="نافذة"></aside>
 <div class="toast" id="toast" role="status"></div>
 <script src="assets/js/data.js?v=1"></script>
-<script src="assets/js/app.js?v=1"></script>
+<script src="assets/js/app.js?v=20261223"></script>
+<script>document.querySelectorAll('#drawer,#kzCart,#kzMenu').forEach(d=>{const f=()=>{d.inert=d.getAttribute('aria-hidden')==='true'};f();new MutationObserver(f).observe(d,{attributes:true,attributeFilter:['aria-hidden']})});</script>
 </body>
 </html>
