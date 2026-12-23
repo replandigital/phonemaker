@@ -239,3 +239,6 @@ em{font-style:normal;color:var(--g)}
 .cats{min-height:180px}
 @media (max-width:1150px){.cats{min-height:456px}}
 @media (max-width:700px){.cats{min-height:500px}}
+
+/* phones: one clean line in the top strip */
+@media (max-width:760px){.topbar .hide-s,.topbar .tb-soc{display:none}.topbar .wrap{justify-content:center}.topbar span{white-space:nowrap}}
