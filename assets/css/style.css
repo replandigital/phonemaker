@@ -242,3 +242,5 @@ em{font-style:normal;color:var(--g)}
 
 /* phones: one clean line in the top strip */
 @media (max-width:760px){.topbar .hide-s,.topbar .tb-soc{display:none}.topbar .wrap{justify-content:center}.topbar span{white-space:nowrap}}
+
+@media (max-width:560px){.hero h1{font-weight:900}}
